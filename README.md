@@ -8,6 +8,6 @@
 
 第四步：如果考虑再用KTO进一步对齐，打开KTO.py，按kto.txt的格式，输入对话及评价，运行KTO.py转化为ShareGPT格式的偏好数据集。
 
-第五步：转到LLaMA，按官方教程部署，将指令数据集和偏好数据集（就是那两个json格式的文件）放到data数据集，记着改一下dataset_info.json里面的内容。
+第五步：转到LLaMA-Factory，按官方教程部署，将指令数据集和偏好数据集（就是那两个json格式的文件）放到data数据集，记着改一下dataset_info.json里面的内容。
 
 第六步：先指令微调后合并再用kto进一步对齐。
